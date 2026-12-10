@@ -26,4 +26,12 @@ Looking to make your internet site greater dynamic and engaging? Learn how to cr
 ![Task Bar image
 ](https://github.com/AndyMagwayer/Animated-Tab-Bar/blob/main/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.png)
 
+## Demo at a glance
 
+A tab-bar interface with SVG icons, a separate highlight element and an active item state.
+
+**Open the demo.** Open [`index.html`](index.html) in a browser. Keep the sibling styles, scripts and assets with the page.
+
+**What to try.** Switch between tabs to compare the active indicator and icon states.
+
+**Project files.** [`index.js`](index.js) · [`main.css`](main.css).
