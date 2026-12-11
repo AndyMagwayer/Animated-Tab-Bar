@@ -26,4 +26,7 @@ Looking to make your internet site greater dynamic and engaging? Learn how to cr
 ![Task Bar image
 ](https://github.com/AndyMagwayer/Animated-Tab-Bar/blob/main/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.png)
 
+## Customize the tab bar
+
+Keep the sample tab SVGs inside the `.menu__item` buttons in [`index.html`](index.html). Each button has a `--bgColorItem` value, so change that value to change the panel color associated with a tab. [`main.css`](main.css) separates the active icon animation from the moving `.menu__border` element. When modifying a tab, check both the active color and the indicator position after switching.
 
