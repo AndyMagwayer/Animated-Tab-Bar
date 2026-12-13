@@ -1,5 +1,10 @@
 # Animated-Tab-Bar
 
+## Keep the indicator aligned when editing tabs
+
+The page background colors live in the `bgColorsBody` array in [index.js](index.js), in button order. That array is separate from the inline icon color on each button in [index.html](index.html). If you add or reorder a button, update the array as well.
+
+The script centers the border from the active button's bounding rectangle and recalculates it when the window resizes. A useful check is to activate a tab near the end, then resize the window without changing tabs: the border should still land under that same tab.
 
 We see tab bars every day.
 
