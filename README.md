@@ -1,3 +1,9 @@
+## Check the initial tab state
+
+The starting selection comes from the `active` class on a button in `index.html`. Keep exactly one starting button active when rearranging the SVG buttons. Reload before testing clicks so the markup-defined state is checked independently of the last selection.
+
+**Source to inspect:** [`index.html`](index.html), [`main.css`](main.css), [`index.js`](index.js).
+
 # Animated-Tab-Bar
 
 
