@@ -26,4 +26,6 @@ Looking to make your internet site greater dynamic and engaging? Learn how to cr
 ![Task Bar image
 ](https://github.com/AndyMagwayer/Animated-Tab-Bar/blob/main/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.png)
 
+## Separate the SVG stroke from the border shape
 
+In [main.css](main.css), `strok` animates the icon, while `clip-path: url(#menu)` shapes the border using the SVG definition in [index.html](index.html). If the border moves correctly but its notch is wrong, inspect the clip path rather than changing the icon animation or positioning script.
