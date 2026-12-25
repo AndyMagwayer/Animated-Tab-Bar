@@ -26,4 +26,6 @@ Looking to make your internet site greater dynamic and engaging? Learn how to cr
 ![Task Bar image
 ](https://github.com/AndyMagwayer/Animated-Tab-Bar/blob/main/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.png)
 
+## Keep keyboard focus distinct from active selection
 
+[main.css](main.css) starts `.menu__item` with `all: unset`, which resets the browser's default button focus styling. [index.js](index.js) only changes the `.active` item when clicked, so a moving border cannot identify a newly keyboard-focused button before activation. Test Tab across the buttons and, in a reuse, add a contrasting `:focus-visible` treatment independent of `.active`.
