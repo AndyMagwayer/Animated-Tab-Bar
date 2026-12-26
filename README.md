@@ -26,4 +26,6 @@ Looking to make your internet site greater dynamic and engaging? Learn how to cr
 ![Task Bar image
 ](https://github.com/AndyMagwayer/Animated-Tab-Bar/blob/main/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.png)
 
+## Close each SVG before adding new menu items
 
+The third and fourth buttons in [index.html](index.html) each start an SVG but omit its explicit closing `</svg>` tag. Check the rendered DOM to see whether the parser repaired the button boundaries, and validate the markup before adding an icon. Since [index.js](index.js) queries `.menu__item` elements directly, an unexpected nesting change could also affect how item indices and indicator positions are calculated.
