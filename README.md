@@ -26,4 +26,6 @@ Looking to make your internet site greater dynamic and engaging? Learn how to cr
 ![Task Bar image
 ](https://github.com/AndyMagwayer/Animated-Tab-Bar/blob/main/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.png)
 
+## Keep page and icon color mappings aligned
 
+The five buttons in [index.html](index.html) have independent `--bgColorItem` values, while [index.js](index.js) sets the page color from `bgColorsBody[index]`, using the click-listener's DOM index. Reordering a button without reordering the JavaScript array changes the page color associated with that button. Check that each item still maps to its intended pair of colors; if adding another item, extend the palette too.
