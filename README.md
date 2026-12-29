@@ -26,4 +26,6 @@ Looking to make your internet site greater dynamic and engaging? Learn how to cr
 ![Task Bar image
 ](https://github.com/AndyMagwayer/Animated-Tab-Bar/blob/main/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.png)
 
+## Check active-state semantics separately from icon animation
 
+[index.html](index.html) starts one button with `.active`; [index.js](index.js) removes and reassigns that class when another button is clicked. It does not update a selected/pressed accessibility state. For a derivative using these as mutually exclusive toggle buttons, expose `aria-pressed` and synchronize it with the existing class on both initialization and activation. Inspect the state before and after clicking, not just the button names or moving border.
