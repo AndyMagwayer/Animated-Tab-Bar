@@ -26,4 +26,6 @@ Looking to make your internet site greater dynamic and engaging? Learn how to cr
 ![Task Bar image
 ](https://github.com/AndyMagwayer/Animated-Tab-Bar/blob/main/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.png)
 
+## Keep tab controls from submitting an enclosing form
 
+The five controls in [index.html](index.html) are `<button>` elements without an explicit `type`, and [index.js](index.js) changes visual selection without canceling form submission. If the bar is reused inside a form, those buttons default to submit controls. Set `type="button"` for navigation-like actions and verify a tab switch never triggers the form's submit handler.
