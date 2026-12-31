@@ -26,4 +26,6 @@ Looking to make your internet site greater dynamic and engaging? Learn how to cr
 ![Task Bar image
 ](https://github.com/AndyMagwayer/Animated-Tab-Bar/blob/main/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.png)
 
+## Selection is not yet navigation
 
+The five `.menu__item` controls in [index.html](index.html) are not paired with destination section elements. [index.js](index.js) handles clicks by reassigning a class, moving the notch and changing the body's color; it never selects an associated content panel. Keep this distinction when integrating the demo into an app: switch the panel along with the visual selection and verify which content is visible after each activation. The original design credit appears at the start of `index.js`.
